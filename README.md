@@ -111,7 +111,7 @@ Paper and citation information will be added upon public release.
 
 ## Acknowledgements
 
-MarineDreamer is developed on top of MarineGym, a GPU-accelerated reinforcement learning platform for underwater robotics. MarineGym builds upon [OmniDrones](https://github.com/btx0424/OmniDrones) and [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac-sim).
+MarineDreamer is developed on top of MarineGym[MarineGym](https://github.com/Marine-RL/MarineGym), a GPU-accelerated reinforcement learning platform for underwater robotics. MarineGym builds upon [OmniDrones](https://github.com/btx0424/OmniDrones) and [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac-sim).
 
 ## Contact
 
